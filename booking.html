@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Peminjaman Ruang</title>
+</head>
+<body>
+  <h2>Form Peminjaman Ruang</h2>
+
+  <form action="#" method="post">
+    <p>
+      <label for="nama">Nama Peminjam</label><br>
+      <input type="text" id="nama" name="nama" required>
+    </p>
+
+    <p>
+      <label for="ruang">Ruang</label><br>
+      <select id="ruang" name="ruang" required>
+        <option value="">-- Pilih Ruang --</option>
+        <option value="R.101">Ruang 101</option>
+        <option value="R.102">Ruang 102</option>
+        <option value="Lab-Kom">Lab Komputer</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="tanggal">Tanggal Pinjam</label><br>
+      <input type="date" id="tanggal" name="tanggal" required>
+    </p>
+
+    <p>
+      <label for="jam_mulai">Jam Mulai</label><br>
+      <input type="time" id="jam_mulai" name="jam_mulai" required>
+    </p>
+
+    <p>
+      <label for="jam_selesai">Jam Selesai</label><br>
+      <input type="time" id="jam_selesai" name="jam_selesai" required>
+    </p>
+
+    <p>
+      <label for="keperluan">Keperluan</label><br>
+      <textarea id="keperluan" name="keperluan" rows="3" required></textarea>
+    </p>
+
+    <button type="submit">Ajukan Peminjaman</button>
+  </form>
+</body>
+</html>
